@@ -5,23 +5,23 @@ class Cutver < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cutver/cutver/releases/download/v0.23.0/cutver-plugins-0.23.0-macos-arm64.tar.gz"
-      sha256 "3751762d9225e3ba0695699516fcca52529bc8be421afee0b84e6d93af32a0c8"
+      url "https://github.com/cutver/cutver/releases/download/v1.0.0/cutver-plugins-1.0.0-macos-arm64.tar.gz"
+      sha256 "0baa90981f8953e7a41f4ddbac305b4cd568b0f37982884804202d394758067b"
     end
     on_intel do
-      url "https://github.com/cutver/cutver/releases/download/v0.23.0/cutver-plugins-0.23.0-macos-x86_64.tar.gz"
-      sha256 "280fb8538d70e9bec4f986e72af3abc9310a3475bd3a4c4a4cb38bcdb4d8e537"
+      url "https://github.com/cutver/cutver/releases/download/v1.0.0/cutver-plugins-1.0.0-macos-x86_64.tar.gz"
+      sha256 "abe730b40ac2304a811dcb742a89e37af9598a69e37b2af556bfd921e8933bcb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cutver/cutver/releases/download/v0.23.0/cutver-plugins-0.23.0-linux-musl-x86_64.tar.gz"
-      sha256 "a693381658c598eacec2410f2f343cd0c211d2045eb2667a1239f447b3a3d000"
+      url "https://github.com/cutver/cutver/releases/download/v1.0.0/cutver-plugins-1.0.0-linux-musl-x86_64.tar.gz"
+      sha256 "c05111efe26759296f78ebad4bd117f2e35f466c0656999dc237a4c2a8c5c77a"
     end
     on_arm do
-      url "https://github.com/cutver/cutver/releases/download/v0.23.0/cutver-plugins-0.23.0-linux-musl-arm64.tar.gz"
-      sha256 "fdcb7405b0589281c95a85e8717c0ae1b7ed939fb6f03ccf8cdaa15f17643a78"
+      url "https://github.com/cutver/cutver/releases/download/v1.0.0/cutver-plugins-1.0.0-linux-musl-arm64.tar.gz"
+      sha256 "65775b71ad28e0ce58037a39cf9ce8e5fcb705b1c7ad177b39ff76791acdae6a"
     end
   end
 
